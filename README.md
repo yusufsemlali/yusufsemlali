@@ -8,7 +8,7 @@
   <a href="https://ysemlali.tech" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-E6B450?style=for-the-badge&logo=safari&logoColor=0B0E14" alt="portfolio"/>
   </a>
-  <a href="https://linkedin.com/in/yusufsemlali" target="_blank">
+  <a href="https://www.linkedin.com/in/youssef-semlali-697688150" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0B0E14?style=for-the-badge&logo=linkedin&logoColor=E6B450" alt="linkedin"/>
   </a>
   <a href="mailto:yusufsemlali@proton.me">
