@@ -88,8 +88,8 @@ Production-grade platform for team recruitment, multi-format tournament brackets
 
 **53,000+ lines** · **62 API endpoints** · **30+ DB tables**
 
-<a href="https://lolfinder.app">
-  <img src="https://img.shields.io/badge/Visit_Website-E6B450?style=for-the-badge&logo=safari&logoColor=0B0E14" />
+<a href="https://github.com/medibrs/lolfinder">
+  <img src="https://img.shields.io/badge/View_Source-0B0E14?style=for-the-badge&logo=github&logoColor=E6B450" />
 </a>
 
 </td>
